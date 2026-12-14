@@ -1,0 +1,9 @@
+{
+  "seed": 731217,
+  "train": [2000,2014], "validation": [2015,2019], "test": [2020,2024],
+  "drop": [0,0.5,1,2,3,5,10],
+  "pulse": [22.5,42], "gap": 4, "last_day": 153, "first_by": 55, "budget": 400,
+  "K_tolerance": 0.03, "C_tolerance": 0.05,
+  "farmer": {"price":6.21, "water":0.1471,"film":300,"wet":180,"feedback":120,"forecast":60},
+  "physics":{"wp":0.13,"d0":0,"wpstar":21.5,"hi":0.4,"psto":0.75,"shape":2.5,"memory":0.04,"cgc":0.07611,"emerge":14,"offK":0.1,"ec":1.5,"eff":1,"extra":0,"wet":0.4,"gain":1,"canopy":0.98,"sink":1,"ratio":1}
+}
