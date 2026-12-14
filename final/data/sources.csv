@@ -1,0 +1,24 @@
+id,source,url,role
+H,本项目第一和第二阶段的冻结天气与日程,https://github.com/jiaju1115-code/shaya-cotton-water/tree/09c870f4874344c50d284a64d512ad5518bd12ba,历史基准和对照
+NASA,NASA POWER 日气象,https://power.larc.nasa.gov/,沿用成员A站点化格点序列
+A,FAO AquaCrop 7.3 发布说明,https://www.fao.org/land-water/news/detail/fao-releases-the-new-aquacrop-version-7.3/en,版本
+AP,FAO AquaCrop 7.3 Python 版发布说明,https://www.fao.org/aquacrop/news-events/news/detail/new-version-of-aquacrop-7.3-available---now-with-python-source-code/,官方项目身份
+AM,Python 7.3 公开镜像的固定提交,https://github.com/javad-rzvn/fao-AquaCrop/tree/e253f7143ac753f83fff19048b983f46e655290f,实际运行源码经一处调用修补
+AC,KU Leuven 7.3 v7.3_typofix 发布包,https://github.com/KUL-RSDA/AquaCrop/releases/tag/v7.3_typofix,实际调用 GUI 包内 Cotton.CRO 等模板
+AQ,FAO AquaCrop Reference Manual 7.2 第三章,https://www.fao.org/media/docs/aquacroplibraries/default-document-library/chapter3aquacropversion7-2.pdf,水分胁迫函数和冠层方程
+AN,FAO AquaCrop Reference Manual 7.2 附录 I.1,https://www.fao.org/media/docs/aquacroplibraries/default-document-library/annexesaquacropversion7-2.pdf,棉花品种参数范围
+D,杜江涛等 2021 基于单作物系数法指导南疆棉花膜下滴灌试验研究 表2至4,https://www.aeeisp.com/zgncslsd/cn/article/pdf/preview/c8951cab-528f-46eb-a2c1-c0c487a2ce19.pdf,水量与产量对照
+W,王亮等 2020 阿瓦提深松处理 表3和表4,https://nygcxb.ijournals.cn/nygcxb/article/pdf/20202017,耗水量与籽棉产量
+F,慕彩芸等 2005 覆膜滴灌棉田蒸散量的模拟研究,https://www.aeeisp.com/nygcxb/cn/article/pdf/preview/20050406.pdf,膜宽几何情景和株密度
+G,Allen 等 FAO 56 第7章 表20,https://www.fao.org/4/x0490e/x0490e0c.htm,滴灌表层湿润比例
+C,Temporal Soil-Water Dynamics and Cotton Productivity Under Irrigation Quota–Interval Combinations 2026,https://www.mdpi.com/2073-4395/16/23/2396,昌吉灌溉组合与 LAI
+S,双膜覆盖和咸水补灌对棉田土壤水盐分布及棉花产量的影响,https://irrigate.whu.edu.cn/jsgg/CN/10.12396/jsgg.2025341,沙雅土壤与覆膜
+SW,Effects of Reduced Winter Irrigation Frequency 2026,https://www.mdpi.com/2073-4395/16/21/2167,沙雅海楼冬灌
+L,刘翔等 亏缺灌溉对南疆棉花生长和水分利用的影响,https://zzs.ujs.edu.cn/pgjxgcxb/CN/10.3969/j.issn.1674-8530.19.0329,分期亏水的方向检验
+T,Subsoiling Orchestrates Evapotranspiration Partitioning 2026,https://www.mdpi.com/2073-4395/16/3/359,蒸发分量和反向证据
+R,FAO Irrigation and Drainage Paper 29 Rev.1 表4和式9,https://www.fao.org/4/t0234e/t0234e03.htm,盐分阈值与地面灌溉淋洗分数
+Q,FAO Materials for subsurface land drainage systems 式43,https://www.fao.org/4/ah861e/ah861e.pdf,盐质量与电导率的近似换算
+P,新疆维吾尔自治区财政厅 2025年11月 新疆收购接近结束 籽棉价格有所回落,https://czt.xinjiang.gov.cn/xjczt/c115021/202511/4ff6d21e29b44f0ebce6d55b834e5b24.shtml,机采籽棉区间
+V,于田县于发改规〔2025〕4号政策解读,https://www.xjyt.gov.cn/zfgk/zhengce/2025-12-08/12204.html,外县收费参照
+M,2024年中国棉花种植成本调查报告 转载,https://www.htt.hk/?p=194475,新疆地方机采棉成本量级
+J,新疆维吾尔自治区财政厅 2025年 中央地膜科学使用回收补贴,https://czt.xinjiang.gov.cn/xjczt/c114969/202512/11181ea1f6d1431d992cb5c093593147.shtml,补贴口径

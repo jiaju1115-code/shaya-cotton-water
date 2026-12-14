@@ -41,7 +41,7 @@ def prepare(folder,rows):
         return '\n'.join(lines)+'\n'
     (data/'C.CRO').write_text(template('Cotton.CRO',{38:1.0,55:169}),'utf8')
     (data/'S.SOL').write_text(template('Loam.SOL',{}).replace('31.0  15.0','30.0  13.0'),'utf8')
-    for u in [70,80,90]:
+    for u in [70,77,80,90]:
         (data/f'M{u}.MAN').write_text(template('ExampleMulch.MAN',{4:u}),'utf8')
     shutil.copyfile(s/'MaunaLoa.CO2',t/'SIMUL/MaunaLoa.CO2')
     (t/'SIMUL/DailyResults.SIM').write_text(' 1 : water\n 2 : growth\n 4 : salt\n 7 : climate\n')
@@ -71,7 +71,7 @@ def prepare(folder,rows):
     return t
 def worker(job):
     j,rows=job
-    f=CACHE/f'batch{j}'
+    f=CACHE/f'batch{j}_{rows[0][0]}'
     t=prepare(f,rows)
     with (f/'stdout').open('w') as out:
         code="import sys; sys.path.insert(0,sys.argv[1]); from modules.startunit import StartTheProgram; StartTheProgram()"
@@ -80,6 +80,8 @@ def worker(job):
 def calc(job):
     j,rows=job
     t=worker(job)
+    log=(t/'OUTP/ListProjectsLoaded.OUT').read_text()
+    assert log.count('Project loaded')==len(rows),log[-400:]
     acc=[]
     for idx,(label,yr,x,mulch,ec) in enumerate(rows):
         pre=f'A{idx:04}PRO'
