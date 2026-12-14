@@ -1,0 +1,21 @@
+{
+  "python": "3.12.5",
+  "numpy": "1.26.4",
+  "pandas": "2.2.2",
+  "config_sha256": "94564e25a8a3905991e9ba5047b2dea926f034f32eff990d2b0c80a8dd01a2ba",
+  "n_schedules": 229,
+  "n_years": 25,
+  "n_B_schedules": 217,
+  "n_B_runs": 5425,
+  "n_valid_B_runs": 5425,
+  "n_days": 967525,
+  "max_abs_residual_mm": 6.217248937900877e-14,
+  "mae_mm": 1.2453478756508797e-14,
+  "total_signed_residual_mm": 4.9275639124601867e-11,
+  "max_abs_season_sum_mm": 6.602496327445806e-13,
+  "max_abs_storage_gap_mm": 1.4210854715202004e-12,
+  "max_abs_et_gap_mm": 1.7763568394002505e-15,
+  "min_pool_mm": 0.0,
+  "min_avail_root_mm": 13.189334694273185,
+  "n_anomaly_days": 0
+}

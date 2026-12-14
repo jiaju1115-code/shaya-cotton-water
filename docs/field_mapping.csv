@@ -1,0 +1,51 @@
+原始字段,标准化字段,单位,数据来源,转换与解释
+YEAR,year,年,data/shaya_daily_2000_2024.csv,公历气象年
+DOY,doy,d,data/shaya_daily_2000_2024.csv,1 起算且闰年保留 366
+YEAR+DOY,date,日期（LST）,气象 CSV,1 月 1 日加 DOY−1 天
+T2M_MAX,tmax_C,℃,NASA POWER MERRA-2,原值
+T2M_MIN,tmin_C,℃,NASA POWER MERRA-2,原值
+T2M,tmean_C,℃,NASA POWER MERRA-2,留存原值。A 的 ET0 取极值均值
+PRECTOTCORR,rain_mm,mm/d,NASA POWER MERRA-2,原始订正降水。仅 Pe 进入水池
+RH2M,rh_pct,%,NASA POWER MERRA-2,ET0 计算中除以 100
+WS2M,wind_m_s,m/s,NASA POWER MERRA-2,2 m 高度风速
+ALLSKY_SFC_SW_DWN,solar_MJ_m2,MJ/(m²·d),NASA POWER CERES SYN1deg,短波辐射原值。无需由 kWh 换算
+ET0,et0_mm,mm/d,run_model.py et0_fao56,调用 A 的 FAO-56 实现
+yr,year,年,results/scenario_by_year.csv,按当年独立匹配
+scen,scenario,编号,results/scenario_by_year.csv,保留 A 原编号。B 编号由设计顺序生成
+irr,nominal_mm,mm,results/scenario_by_year.csv,名义定额。未替代实灌合计
+n_irr,nominal_N,次,results/scenario_by_year.csv,名义参数。模板起始块数经逐段取整
+Date,date,日期,run_model.py run_season,仅正式生育期 DOY 100 至 268
+Date.dayofyear−PLANT,dap,d,run_model.py,从 0 计数。管理分期见 stage_calendar.csv
+stages,stage_id,编号,run_model.py make_schedule,按 dap/168 与 0.15 0.35 0.80 比较分为 1 至 4
+Pe,rain_effective_mm,mm,run_model.py run_season,全年自元旦每 10 d 成块汇总折减后按日雨比例分回
+P−Pe,rain_excluded_mm,mm,B 适配层,降雨折减项。未辨识的水量不归入径流或 DP
+I,irrigation_mm,mm,run_model.py irr[doy],实灌日程叠加后按日期入账
+cin−Pe,infiltration_mm,mm,run_model.py cin,等于灌溉施用量。模型无灌溉损失项
+未模拟,runoff_mm,mm,B 边界说明,NA。无独立 R。净入流平衡不再扣除
+未模拟,capillary_mm,mm,B 边界说明,模型结构项为 0。无地下水模块或观测
+dp / DP,drainage_mm,mm,run_model.py 根区结余,当日入水超过 Dr 部分。解释为其下已达田持时的剖面排出
+Dr,root_depletion_mm,mm,run_model.py,日末根区相对田间持水量的亏缺
+De,surface_depletion_mm,mm,run_model.py,表层蒸发系数状态。不能再扣一次储量
+Zr,root_depth_m,m,run_model.py,随 DAP 线性增长并封顶于 ZNORM
+TAW,root_available_capacity_mm,mm,run_model.py,1000×(FC−WPp)×Zr
+FC×ZNORM 与 Dr,storage_mm,mm,固定剖面解释,1000×FC×ZNORM−Dr。未生根区视为处于田持
+CC,cc,比例,run_model.py cc_curve,冠层覆盖比例
+Ks,ks,比例,run_model.py,水分胁迫系数。越低表明抑制越强
+Es,evap_mm,mm,run_model.py,当天土壤蒸发
+Tr,trans_mm,mm,run_model.py,当天作物蒸腾
+ETc / ET,et_mm,mm,run_model.py,Es+Tr。逐日与季合计
+ETg,et_green_mm,mm,原始 ETg 仅核对,B 用来源池重算。原式 min(Pe与ETc)
+ETb,et_blue_mm,mm,原始 ETb 仅核对,B 用灌溉及地下水来源蒸散之和重算
+Bio,biomass_t_ha,t/ha,run_model.py,累计 bio 乘 0.01
+Yseed,yield_seed_t_ha,t/ha,run_model.py,HI×Bio。阶段表重复全季最终籽棉产量
+Ylint,yield_lint_t_ha,t/ha,run_model.py,Yseed×0.40。仅辅助核对
+WF_blue,wf_blue_m3_t,m³/t 籽棉,A 汇总为皮棉,B 按 10×蓝 ET/Yseed 重算
+WF_green,wf_green_m3_t,m³/t 籽棉,A 汇总为皮棉,B 按 10×绿 ET/Yseed 重算
+WF_total,wf_consumptive_m3_t,m³/t 籽棉,A 汇总为皮棉,B 按 10×总 ET/Yseed 重算。无灰水
+WUE,A_WUE,kg 皮棉/m³,results/scenario_summary.csv,仅复核。1000×Ylint/(10×ET)
+N,A_year_count,年,results/scenario_summary.csv,每个日程 25 个完整季
+无,wf_grey_m3_t,m³/t 籽棉,B 计算边界,NA。缺施用量及流失和浓度参数
+无,storage_green_mm / storage_irrig_mm / storage_ground_mm,mm,B 来源追踪,日末三种水源储量
+无,et_initial_mm,mm,B 初始水被动标记,季初已在剖面中的水贡献的 ET。和蓝绿重叠不可相加
+无,cwu_blue_m3_ha / cwu_green_m3_ha,m³/ha,B 计算,10×对应来源 ET
+无,residual_mm,mm,B 守恒核对,由 Dr 算得的储水变化减模型净收支。未作调平

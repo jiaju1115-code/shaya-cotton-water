@@ -1,0 +1,13 @@
+{
+  "run_model.py": "34d524d16433b645069d98e3177909463e7039c6a0b1187f43f6c5d5ac2a7483",
+  "calibrate.py": "0986f6356c964aa356762798a62f4b34ec2908e055e3686c918246d70c36bfa2",
+  "plots.py": "ad04e62c44e8230d995b18fdd6c4e6831eb92450361aa5749f545e7ef1fa8feb",
+  "build_two_docs.py": "2b4dc81215202adc994e9e764e36fa417641e19383400afb39c6dc193a4dd49c",
+  "data/shaya_daily_2000_2024.csv": "14556927b7af94d3c589f9945cb3d023af7ec833cf15d79f9be5c36afabf51dd",
+  "data/shaya_climate_monthly.json": "9fe5e54f910f54e606d77457c6e0b6ce94f6f04a3398c833d85bb09715521fab",
+  "results/scenario_by_year.csv": "fb74f925e8e82929411ae524b8ef835c2a827bf2ccf98264f6cf52ab9f831a63",
+  "results/scenario_summary.csv": "ba3356a9049b6614a0f48f3bd08bf936ac865a7e24998bcb54e39752ce541f87",
+  "results/daily_2015_400_12.csv": "11a0f81352de23e7a8f960941353bf8d78cda77a47b31d101a05ec2a8107b06e",
+  "results/base_years.csv": "dcd0fafb55bfaec33a22fa48176b2e3a53ab8600ca6db6285d46e00fd561dcec",
+  "results/calibration.csv": "41c7a96dc366e8e43b8cb8a897e56b70b6fa246b40bf3149ddc6701de569de20"
+}

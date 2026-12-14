@@ -1,0 +1,8 @@
+* text=auto eol=lf
+# Keep A's archived inputs, source and curated comparison tables byte-identical.
+member_a/** -text
+configs/experiment.json -text
+examples/** -text
+docs/field_mapping.csv -text
+*.png binary
+*.svg text eol=lf
