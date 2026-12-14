@@ -1,0 +1,6 @@
+*.py text eol=lf
+*.md text eol=lf
+design.json text eol=lf
+published/** -text
+figures/*.png binary
+figures/*.svg text eol=lf

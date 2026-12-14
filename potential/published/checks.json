@@ -1,0 +1,66 @@
+{
+  "four": {
+    "solutions": 1750,
+    "front": 28898,
+    "residual": 1.3926637620897964e-12
+  },
+  "season": {
+    "solutions": 1050,
+    "front": 18472,
+    "residual": 1.1368683772161603e-12
+  },
+  "season_noextra": {
+    "solutions": 1050,
+    "front": 7993,
+    "residual": 9.663381206337363e-13
+  },
+  "season_protected": {
+    "solutions": 1050,
+    "front": 980,
+    "residual": 8.242295734817162e-13
+  },
+  "event": {
+    "solutions": 1050,
+    "front": 20236,
+    "residual": 9.094947017729282e-13
+  },
+  "event_noextra": {
+    "solutions": 1050,
+    "front": 8192,
+    "residual": 7.389644451905042e-13
+  },
+  "event_protected": {
+    "solutions": 1050,
+    "front": 970,
+    "residual": 8.242295734817162e-13
+  },
+  "synergy": {
+    "solutions": 1050,
+    "front": 18907,
+    "residual": 1.0231815394945443e-12
+  },
+  "synergy_noextra": {
+    "solutions": 1050,
+    "front": 8727,
+    "residual": 7.958078640513122e-13
+  },
+  "synergy_protected": {
+    "solutions": 1050,
+    "front": 1164,
+    "residual": 6.821210263296962e-13
+  },
+  "A_and_B_independent": {
+    "n": 1050,
+    "max_gap": 9.733867045724764e-10,
+    "max_blue_error_m3ha": 4.991761670680717e-09
+  },
+  "fixed": 4200,
+  "screen": 2800,
+  "common": 5600,
+  "dynamic": 5600,
+  "dual_checks": 350,
+  "archive": {
+    "output_tables": 93,
+    "noncausal_switch": "tests with altered future forcing passed"
+  }
+}

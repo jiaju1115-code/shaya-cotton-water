@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "parent": "f530ba5518c2f0e85bdd7bd55813fbb86f0e92f2",
+  "train": [
+    2000,
+    2014
+  ],
+  "validation": [
+    2015,
+    2019
+  ],
+  "test": [
+    2020,
+    2024
+  ],
+  "seed": 620431,
+  "limits_pct": [
+    0,
+    0.5,
+    1,
+    2,
+    3,
+    5,
+    10
+  ],
+  "info": "Day t sees state after t-1, raw rain through t-1. Prefix differences of A ten-day effective rain including day 99 in first block. Forecast from training-only calendar mean plus last 3 days anomalies; no future truth. Fixed and oracle use original A. Compare controllers with matched baseline and causal replays.",
+  "cross_year_rule": "Within each family screen on training, rank train-feasible by validation violation then train+validation objective, freeze before test. Count failures including no-feasible. Evaluate storage both ways.",
+  "capacity": "daily cap = largest day from 12 A templates; no other stage or season limit. Additional event cap 30 mm and intervals 4/5/7/9 d for pulse experiments. Diagnostic relaxed cap=30 mm/day.",
+  "sensitivity": "one factor at a time, initial deficit mm=0/15/30; green=0/0.25/0.5/0.75/1; PRAW=0.30/0.35/0.40; WPp=0.12/0.13/0.14; potential soil evaporation multiplier=0.70/0.85/1/1.15; WPstar=0.9/1.1 times original; flowering stress penalty 10% x mean(1-Ks) or 20%.",
+  "grid_step_mm": [
+    20,
+    10,
+    5,
+    2,
+    1,
+    0.5,
+    0.1
+  ],
+  "daily_blocks": [
+    7,
+    5,
+    3,
+    1
+  ],
+  "evap_factor": 0.85,
+  "capacity_event_mm": 30,
+  "forecast_horizon": 5,
+  "economics": "unitless parameter sweeps. No market or policy quotes."
+}

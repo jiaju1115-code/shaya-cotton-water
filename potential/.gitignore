@@ -1,0 +1,8 @@
+/cache/
+/results/
+/reference/
+/reference.zip
+*.log
+*.docx
+*.pdf
+__pycache__/

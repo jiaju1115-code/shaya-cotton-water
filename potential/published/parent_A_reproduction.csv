@@ -1,0 +1,5 @@
+﻿file,rows,max_abs_diff,byte_equal
+results/scenario_by_year.csv,300,0.0,True
+results/scenario_summary.csv,12,0.0,True
+results/base_years.csv,25,0.0,True
+results/daily_2015_400_12.csv,365,0.0,True
